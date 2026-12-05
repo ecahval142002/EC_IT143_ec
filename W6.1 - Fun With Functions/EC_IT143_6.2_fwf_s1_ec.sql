@@ -1,0 +1,1 @@
+--Q1 How Can I obtain the firstname of a customer from the same column?
